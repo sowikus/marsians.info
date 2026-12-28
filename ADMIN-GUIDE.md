@@ -164,7 +164,7 @@ GitHub Pages автоматически обновится через 1-2 мин
 ## Структура проекта
 
 ```
-marsians-club/
+marsians.info/
 ├── data/
 │   ├── events.json      # Данные о мероприятиях
 │   └── members.json     # Данные о членах клуба
