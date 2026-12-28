@@ -73,9 +73,18 @@
     "nickname": "SOWIKUS",
     "role": "FIRST5",
     "position": "F5",
-    "location": "Ольденбург, Германия",
+    "location": "Шепс, Германия",
     "image": "images/members/f5/sowikus.png",
     "imagePosition": "center 15%"
+  },
+  {
+    "id": 9,
+    "name": "Борис Юров",
+    "nickname": "BORIS",
+    "role": "MEMBER",
+    "location": "Москва",
+    "image": "images/members/mem/boris.jpg",
+    "imagePosition": "center top"
   },
   {
     "id": 10,
@@ -124,12 +133,30 @@
     "imagePosition": "center 15%"
   },
   {
-    "id": 9,
-    "name": "Борис Юров",
-    "nickname": "BORIS",
+    "id": 15,
+    "name": "Александр Карельский",
+    "nickname": "CROUWLEY",
+    "role": "MEMBER",
+    "location": "Череповец",
+    "image": "images/members/mem/crouwley.jpg",
+    "imagePosition": "center 20%"
+  },
+  {
+    "id": 16,
+    "name": "Антон Королев",
+    "nickname": "STERKH",
     "role": "MEMBER",
     "location": "Москва",
-    "image": "images/members/mem/boris.jpg",
-    "imagePosition": "center top"
+    "image": "images/members/mem/sterkh.jpg",
+    "imagePosition": "center 20%"
+  },
+  {
+    "id": 17,
+    "name": "Давид Лютов",
+    "nickname": "LYUTO",
+    "role": "MEMBER",
+    "location": "Ереван",
+    "image": "images/members/mem/lyuto.jpg",
+    "imagePosition": "center 15%"
   }
 ]

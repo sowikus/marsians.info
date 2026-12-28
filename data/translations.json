@@ -97,13 +97,15 @@
     },
     "events": {
       "title": "Мероприятия",
-      "more": "Подробнее"
+      "more": "Подробнее",
+      "schedule": "Календарь Moto Rally Cup →"
     },
     "contact": {
       "title": "Контакты",
       "email": "Email",
       "whatsapp": "WhatsApp",
-      "first5": "Контакты FIRST5 руководства"
+      "first5": "Контакты FIRST5 руководства",
+      "applform": "Заявление на вход в Клуб"
     },
     "footer": {
       "subtitle": "Мотоклуб спортсменов",
@@ -213,13 +215,15 @@
     },
     "events": {
       "title": "Veranstaltungen",
-      "more": "Mehr Informationen"
+      "more": "Mehr Informationen",
+      "schedule": "Moto Rally Cup Terminkalender →"
     },
     "contact": {
       "title": "Kontakte",
       "email": "Email",
       "whatsapp": "WhatsApp",
-      "first5": "Kontakte FIRST5 Führung"
+      "first5": "Kontakte FIRST5 Führung",
+      "applform": "Aufnahmeantrag"
     },
     "footer": {
       "subtitle": "Motoklub der Sportler",
@@ -329,13 +333,15 @@
     },
     "events": {
       "title": "Events",
-      "more": "More info"
+      "more": "More info",
+      "schedule": "Moto Rally Cup schedule →"
     },
     "contact": {
       "title": "Contact",
       "email": "Email",
       "whatsapp": "WhatsApp",
-      "first5": "FIRST5 Leadership Contacts"
+      "first5": "FIRST5 Leadership Contacts",
+      "applform": "Application Form Download"
     },
     "footer": {
       "subtitle": "International Motorcycle Club",

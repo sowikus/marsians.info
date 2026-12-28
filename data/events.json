@@ -2,11 +2,11 @@
   {
     "id": 1,
     "title": {
-      "ru": "👽 МотоВесна",
-      "en": "👽 Moto Spring",
-      "de": "👽 Moto Frühling"
+      "ru": "👽 МотоЗима",
+      "en": "👽 Moto Winter",
+      "de": "👽 Moto Winter"
     },
-    "date": "2026-04-04",
+    "date": "2026-11-14",
     "location": {
       "ru": "Москва",
       "en": "Moscow",
@@ -29,318 +29,22 @@
   {
     "id": 2,
     "title": {
-      "ru": "Золото Кагана",
-      "en": "Kagan's Gold",
-      "de": "Kagans Gold"
+      "ru": "👽 Зимний ДР клуба",
+      "en": "👽 Moto Winter",
+      "de": "👽 Winter GT des Clubs"
     },
-    "date": "2026-04-24",
-    "dateEnd": "2026-04-28",
+    "date": "2026-12-11",
     "location": {
-      "ru": "Астрахань",
-      "en": "Astrakhan",
-      "de": "Astrachan"
+      "ru": "Дубай",
+      "en": "Dubai",
+      "de": "Dubai"
     },
     "description": {
-      "ru": "Ралли-рейд, этап Чемпионата России по мотоциклетному спорту.",
-      "en": "Rally-raid, Russian Motorcycle Championship stage.",
-      "de": "Rally-Raid, Etappe der russischen Motorradmeisterschaft."
+      "ru": "Обязательная поездка клуба на зимний день рождения.",
+      "en": "The club’s mandatory winter birthday gathering.",
+      "de": "Pflichtausflug des Clubs zu winterlichen Geburtstag."
     },
     "image": "images/events/event2.jpg",
-    "category": {
-      "ru": "Ралли-рейд",
-      "en": "Rally-Raid",
-      "de": "Rally-Raid"
-    },
-    "url": "https://www.zolotokagana.ru"
-  },
-  {
-    "id": 3,
-    "title": {
-      "ru": "Открытие сезона",
-      "en": "Season Opening",
-      "de": "Saisonstart"
-    },
-    "date": "2026-05-01",
-    "location": {
-      "ru": "Малаховка",
-      "en": "Malakhovka",
-      "de": "Malakhovka"
-    },
-    "description": {
-      "ru": "Открытие мотосезона MARSIANS MCC в Малаховке.",
-      "en": "MARSIANS MCC motorcycle season opening in Malakhovka.",
-      "de": "MARSIANS MCC Motorrad Saisonstart in Malakhovka."
-    },
-    "image": "images/events/event3.jpg",
-    "category": {
-      "ru": "Встреча",
-      "en": "Meetup",
-      "de": "Treffen"
-    }
-  },
-  {
-    "id": 4,
-    "title": {
-      "ru": "Открытие сезона",
-      "en": "Season Opening",
-      "de": "Saisonstart"
-    },
-    "date": "2026-05-01",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Московский мотофестиваль - общегородской мотосбор, проход колонной через город, культурные мероприятия. Дата уточняется.",
-      "en": "Moscow Moto Festival - citywide motorcycle gathering, column ride through the city, cultural events. Date TBA.",
-      "de": "Moskauer Moto Festival - stadtweite Motorradversammlung, Spaltenfahrt durch die Stadt, kulturelle Veranstaltungen. Datum TBA."
-    },
-    "image": "images/events/event1.jpg",
-    "category": {
-      "ru": "Фестиваль",
-      "en": "Festival",
-      "de": "Festival"
-    },
-    "url": "https://m.vk.com/club212527438"
-  },
-  {
-    "id": 5,
-    "title": {
-      "ru": "👽 DEN Memory Run",
-      "en": "👽 DEN Memory Run",
-      "de": "👽 DEN Memory Run"
-    },
-    "date": "2026-05-16",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Памятный мотопробег в честь нашего брата Den.",
-      "en": "Memorial ride in honor of our brother Den.",
-      "de": "Gedenkfahrt zu Ehren unseres Bruders Den."
-    },
-    "image": "images/events/event2.jpg",
-    "category": {
-      "ru": "Обязательное",
-      "en": "Mandatory",
-      "de": "Pflicht"
-    },
-    "mandatory": true
-  },
-  {
-    "id": 6,
-    "title": {
-      "ru": "РМЦ - 1 этап",
-      "en": "RMC - Stage 1",
-      "de": "RMT - Etappe 1"
-    },
-    "date": "2026-05-30",
-    "dateEnd": "2026-05-31",
-    "dateAlt": "2026-05-06",
-    "dateAltEnd": "2026-05-07",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Ралли МотоЦунами - дорожное ралли для мотоциклов. Основная дата 30-31 мая, запасная 6-7 мая.",
-      "en": "Rally MotoTsunami - road rally for motorcycles. Main date May 30-31, backup May 6-7.",
-      "de": "Rally MotoTsunami - Straßenrallye für Motorräder. Hauptdatum 30. bis 31. Mai, Reservetermin 6. bis 7. Mai."
-    },
-    "image": "images/events/event3.jpg",
-    "category": {
-      "ru": "Дорожное ралли",
-      "en": "Road Rally",
-      "de": "Straßenrallye"
-    },
-    "url": "https://www.motorallycup.ru"
-  },
-  {
-    "id": 7,
-    "title": {
-      "ru": "МотоРодео - 1 этап",
-      "en": "Moto Rodeo - Stage 1",
-      "de": "Moto Rodeo - Etappe 1"
-    },
-    "date": "2026-06-01",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Первый этап соревнований по мотородео.",
-      "en": "First stage of moto rodeo competition.",
-      "de": "Erste Etappe des Moto-Rodeo-Wettbewerbs."
-    },
-    "image": "images/events/event1.jpg",
-    "category": {
-      "ru": "Соревнования",
-      "en": "Competition",
-      "de": "Wettbewerb"
-    },
-    "url": "https://vk.ru/moto_rodeo"
-  },
-  {
-    "id": 8,
-    "title": {
-      "ru": "Фестиваль Движение",
-      "en": "Movement Festival",
-      "de": "Festival Bewegung"
-    },
-    "date": "2026-06-05",
-    "dateEnd": "2026-06-07",
-    "location": {
-      "ru": "Екатеринбург",
-      "en": "Yekaterinburg",
-      "de": "Jekaterinburg"
-    },
-    "description": {
-      "ru": "Крупнейший мотофестиваль на Урале с участием байкеров со всей России.",
-      "en": "The largest motorcycle festival in the Urals with bikers from all over Russia.",
-      "de": "Das größte Motorradfestival in den Urals mit Bikern aus ganz Russland."
-    },
-    "image": "images/events/event2.jpg",
-    "category": {
-      "ru": "Фестиваль",
-      "en": "Festival",
-      "de": "Festival"
-    }
-  },
-  {
-    "id": 9,
-    "title": {
-      "ru": "РМЦ - 2 этап",
-      "en": "RMC - Stage 2",
-      "de": "RMT - Etappe 2"
-    },
-    "date": "2026-07-04",
-    "dateEnd": "2026-07-05",
-    "dateAlt": "2026-07-11",
-    "dateAltEnd": "2026-07-12",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Ралли МотоЦунами - дорожное ралли для мотоциклов. Основная дата 4-5 июля, запасная 11-12 июля.",
-      "en": "Rally MotoTsunami - road rally for motorcycles. Main date July 4-5, backup July 11-12.",
-      "de": "Rally MotoTsunami - Straßenrallye für Motorräder. Hauptdatum 4. bis 5. Juli, Reservetermin 11. bis 12. Juli."
-    },
-    "image": "images/events/event3.jpg",
-    "category": {
-      "ru": "Дорожное ралли",
-      "en": "Road Rally",
-      "de": "Straßenrallye"
-    },
-    "url": "https://www.motorallycup.ru"
-  },
-  {
-    "id": 10,
-    "title": {
-      "ru": "👽 7th MARSIANS Birthday Week",
-      "en": "👽 7th MARSIANS Birthday Week",
-      "de": "👽 7. MARSIANS Geburtstagswoche"
-    },
-    "date": "2026-07-13",
-    "dateEnd": "2026-07-19",
-    "location": {
-      "ru": "TBA",
-      "en": "TBA",
-      "de": "TBA"
-    },
-    "description": {
-      "ru": "Неделя празднования 7-летия клуба MARSIANS MCC. Обязательное мероприятие для всех членов клуба!",
-      "en": "Week-long celebration of MARSIANS MCC 7th anniversary. Mandatory event for all club members!",
-      "de": "Wochenlange Feier der 7. Jahrestag des MARSIANS MCC. Obligatorisches Ereignis für alle Clubmitglieder!"
-    },
-    "image": "images/events/event1.jpg",
-    "category": {
-      "ru": "Обязательное",
-      "en": "Mandatory",
-      "de": "Pflicht"
-    },
-    "mandatory": true
-  },
-  {
-    "id": 11,
-    "title": {
-      "ru": "МотоРодео - 2 этап",
-      "en": "Moto Rodeo - Stage 2",
-      "de": "Moto Rodeo - Etappe 2"
-    },
-    "date": "2026-07-20",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Второй этап соревнований по мотородео.",
-      "en": "Second stage of moto rodeo competition.",
-      "de": "Zweite Etappe des Moto-Rodeo-Wettbewerbs."
-    },
-    "image": "images/events/event2.jpg",
-    "category": {
-      "ru": "Соревнования",
-      "en": "Competition",
-      "de": "Wettbewerb"
-    },
-    "url": "https://vk.ru/moto_rodeo"
-  },
-  {
-    "id": 12,
-    "title": {
-      "ru": "РМЦ - 3 этап (Финал)",
-      "en": "RMC - Stage 3 (Final)",
-      "de": "RMT - Etappe 3 (Finale)"
-    },
-    "date": "2026-08-15",
-    "dateEnd": "2026-08-16",
-    "dateAlt": "2026-08-22",
-    "dateAltEnd": "2026-08-23",
-    "location": {
-      "ru": "Москва",
-      "en": "Moscow",
-      "de": "Moskau"
-    },
-    "description": {
-      "ru": "Ралли МотоЦунами - финальный этап дорожного ралли. Основная дата 15-16 августа, запасная 22-23 августа.",
-      "en": "Rally MotoTsunami - final stage of road rally. Main date August 15-16, backup August 22-23.",
-      "de": "Rally MotoTsunami - finale Etappe der Straßenrallye. Hauptdatum 15. bis 16. August, Reservetermin 22. bis 23. August."
-    },
-    "image": "images/events/event3.jpg",
-    "category": {
-      "ru": "Дорожное ралли",
-      "en": "Road Rally",
-      "de": "Straßenrallye"
-    },
-    "url": "https://www.motorallycup.ru"
-  },
-  {
-    "id": 13,
-    "title": {
-      "ru": "👽 B.B.Fest",
-      "en": "👽 B.B.Fest",
-      "de": "👽 B.B.Fest"
-    },
-    "date": "2026-08-23",
-    "location": {
-      "ru": "Бор, МО",
-      "en": "Bor, Moscow Region",
-      "de": "Bor, Moskauer Region"
-    },
-    "description": {
-      "ru": "Байкерский фестиваль в Подмосковье. Обязательный выезд клуба.",
-      "en": "Biker festival in Moscow Region. Mandatory club attendance.",
-      "de": "Biker-Festival in der Moskauer Region. Obligatorischer Clubbesuch."
-    },
-    "image": "images/events/event1.jpg",
     "category": {
       "ru": "Обязательное",
       "en": "Mandatory",
@@ -529,4 +233,5 @@
     },
     "mandatory": true
   }
+
 ]

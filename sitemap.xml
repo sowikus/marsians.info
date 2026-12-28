@@ -4,17 +4,17 @@
 
     <!-- Main Page -->
     <url>
-        <loc>https://marsians.info/</loc>
+        <loc>https://marsians-mcc.com/</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians.info/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://marsians.info/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians-mcc.com/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://marsians-mcc.com/"/>
     </url>
 
     <!-- About Section -->
     <url>
-        <loc>https://marsians.info/#about</loc>
+        <loc>https://marsians-mcc.com/#about</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
@@ -22,7 +22,7 @@
 
     <!-- Philosophy Section -->
     <url>
-        <loc>https://marsians.info/#philosophy</loc>
+        <loc>https://marsians-mcc.com/#philosophy</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -30,7 +30,7 @@
 
     <!-- Members Section -->
     <url>
-        <loc>https://marsians.info/#members</loc>
+        <loc>https://marsians-mcc.com/#members</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -38,17 +38,17 @@
 
     <!-- Events Page -->
     <url>
-        <loc>https://marsians.info/events.html</loc>
+        <loc>https://marsians-mcc.com/events.html</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians.info/events.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://marsians.info/events.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians-mcc.com/events.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://marsians-mcc.com/events.html"/>
     </url>
 
     <!-- Geography Section -->
     <url>
-        <loc>https://marsians.info/#geography</loc>
+        <loc>https://marsians-mcc.com/#geography</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
@@ -56,7 +56,7 @@
 
     <!-- Membership Section -->
     <url>
-        <loc>https://marsians.info/#membership</loc>
+        <loc>https://marsians-mcc.com/#membership</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -64,17 +64,17 @@
 
     <!-- Memorial Page -->
     <url>
-        <loc>https://marsians.info/memorial.html</loc>
+        <loc>https://marsians-mcc.com/memorial.html</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians.info/memorial.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://marsians.info/memorial.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://marsians-mcc.com/memorial.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://marsians-mcc.com/memorial.html"/>
     </url>
 
     <!-- Contact Section -->
     <url>
-        <loc>https://marsians.info/#contact</loc>
+        <loc>https://marsians-mcc.com/#contact</loc>
         <lastmod>2025-01-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>

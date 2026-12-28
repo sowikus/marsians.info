@@ -1,5 +1,5 @@
 # robots.txt for MARSIANS MCC
-# https://marsians.info
+# https://marsians-mcc.com
 
 User-agent: *
 Allow: /
@@ -16,7 +16,7 @@ Allow: /js/
 Allow: /images/
 
 # Sitemap location
-Sitemap: https://marsians.info/sitemap.xml
+Sitemap: https://marsians-mcc.com/sitemap.xml
 
 # Crawl-delay for specific bots (optional)
 User-agent: Googlebot

@@ -19,7 +19,7 @@
 ## Структура проекта
 
 ```
-marsians.info/
+marsians-club/
 ├── index.html          # Главная страница
 ├── css/
 │   ├── nasalization.css # Подключение шрифта NASALIZATION
